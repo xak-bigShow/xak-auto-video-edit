@@ -1,0 +1,7 @@
+interface:
+  display_name: "XHS Local Content Pack"
+  short_description: "Create polished Xiaohongshu packs for local shops"
+  default_prompt: "Use $xhs-local-content-pack to create a polished Xiaohongshu content pack from my local shop素材."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,37 @@
+# Local media and generated publishing packs
+素材库/
+素材/
+media/
+images/
+videos/
+video/
+output/
+exports/
+dist/
+
+# Large/common media formats
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.heic
+*.heif
+*.mov
+*.mp4
+*.m4v
+*.avi
+*.mkv
+
+# Temporary files
+.DS_Store
+.tmp*/
+tmp/
+*.log
+
+# Build artifacts
+.build/
+*.o
+*.swiftmodule
+*.swiftdoc
+/make_xhs_images
